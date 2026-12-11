@@ -1,0 +1,30 @@
+{
+  "demand_model": {
+    "algorithm": "RandomForestRegressor",
+    "features": [
+      "station_id",
+      "hour",
+      "day_of_week",
+      "is_weekend",
+      "temperature_c",
+      "traffic_index",
+      "charger_count"
+    ],
+    "mae": 0.0404,
+    "r2_score": 0.9309,
+    "training_samples": 3600
+  },
+  "fault_model": {
+    "algorithm": "RandomForestClassifier + IsolationForest",
+    "features": [
+      "voltage_v",
+      "current_a",
+      "temperature_c",
+      "error_rate",
+      "uptime_hours",
+      "power_factor"
+    ],
+    "accuracy": 1.0,
+    "training_samples": 2400
+  }
+}
